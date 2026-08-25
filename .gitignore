@@ -1,0 +1,6 @@
+node_modules/
+frontend/dist/
+backend/event_archive.db
+__pycache__/
+*.pyc
+.DS_Store
